@@ -1,0 +1,2 @@
+Welcome to the Empire-Mod Wiki!
+This will be a place for all relevant information retaining to empire mod to be put. From explaining mechanics to what certain buildings do, it's all here! I will probably be filling out quite a few pages myself, but the community will no doubt make lots of them. So, without further ado, get writing!
